@@ -1,0 +1,483 @@
+/* ================= RESET ================= */
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= VARIABLES ================= */
+:root 
+{
+    --primario: #3498db;
+    --secundario: #2c3e50;
+    --fondo: #f4f4f4;
+    --blanco: #ffffff;
+    --texto: #333;
+}
+
+body 
+{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--texto);
+}
+
+html 
+{
+    scroll-behavior: smooth;
+}
+
+/* ================= ESTRUCTURA GLOBAL ================= */
+.container 
+{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+/* ================= HEADER ================= */
+header 
+{
+    background: var(--secundario);
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .container 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo 
+{
+    color: var(--primario);
+    font-size: 1.5rem;
+}
+
+nav 
+{
+    display: flex;
+    gap: 2rem;
+}
+
+nav a 
+{
+    color: var(--blanco);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover 
+{
+    color: var(--primario);
+}
+
+/* ================= HERO ================= */
+.hero 
+{
+    height: 100vh;
+    background-image: url("imagen-fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero .container 
+{
+    position: relative;
+    color: #ffffff;
+    z-index: 1;
+
+}
+
+.hero h2 
+{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+
+.hero-content 
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text 
+{
+    width: 50%;
+}
+
+.hero-text h1 
+{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p 
+{
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+.btn 
+{
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: #4ea3db;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.hero-imagine
+{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+.hero-img img 
+{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+/* BOTONES */
+button, .btn 
+{
+    background: var(--primario);
+    color: var(--blanco);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s;
+}
+
+button:hover, .btn:hover 
+{
+    transform: translateY(-8px);
+    background: #f29c1b;
+}
+
+/* ================= SECCIONES ================= */
+section 
+{
+    padding: 5rem 0;
+}
+
+#sobre-mi 
+{
+    background: var(--fondo);
+}
+
+.sobre-mi
+{
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+.sobre-mi-imagen
+{
+     width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgb(8, 7, 7);
+    margin-bottom: 20px;
+}
+
+.habilidades-internas
+{
+    margin-top: 3rem;
+}
+
+.lista-habilidades 
+{
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.lista-habilidades li 
+{
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ================= PROYECTOS ================= */
+#proyectos 
+{
+    background-image: url("imagenfonfo-proyectos.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 6rem 0;
+    position: relative;
+}
+
+.titulo-seccion 
+{
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 4rem;
+    color: var(--secundario);
+}
+
+/* GRID CENTRADO */
+.proyectos-grid 
+{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+}
+
+/* CARD */
+.proyecto-card 
+{
+    border-top: 6px solid var(--primario);
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    overflow: hidden;
+
+    /* PARA ALINEAR BOTONES */
+    display: flex;
+    flex-direction: column;
+}
+
+/* EFECTO HOVER */
+.proyecto-card:hover 
+{
+    transform: translateY(-12px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+
+/* IMAGEN */ 
+.proyecto-card img 
+{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+}
+
+/* TITULO */
+.proyecto-card h3 
+{
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--secundario);
+}
+
+/* TAG */
+.tag 
+{
+    display: inline-block;
+    background: #eaf4fc;
+    color: var(--primario);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.tag.especial 
+{
+    background: var(--primario);
+    color: white;
+}
+
+.proyecto-card a 
+{
+    margin-top: auto;
+}
+
+/* TEXTO */
+.proyecto-card p
+{
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+/* BOTON */
+.btn-card {
+    display: block;
+    padding: 0.8rem;
+    background: var(--primario);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background 0.3s;
+}
+
+.btn-card:hover 
+{
+    background: #1b54f2;
+}
+
+/* ================= Contacto ================= */
+
+#contacto 
+{
+    background-image: url("imagen-contacto.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 6rem 0;
+    position: relative;
+}
+
+#contacto::before 
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+#contacto .container 
+{
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.contacto-grid 
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+/* REDES */
+.contacto-info h3 
+{
+    margin-bottom: 1rem;
+}
+
+.contacto-info p 
+{
+    margin-bottom: 2rem;
+}
+
+.redes 
+{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.redes a 
+{
+    text-decoration: none;
+    color: white;
+    background: var(--primario);
+    padding: 0.8rem 1.2rem;
+    border-radius: 30px;
+    width: fit-content;
+}
+
+/* FORMULARIO */
+.contacto-form form 
+{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contacto-form input,
+.contacto-form textarea 
+{
+    padding: 1rem;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+}
+
+.contacto-form textarea 
+{
+    resize: none;
+}
+
+.contacto-form button 
+{
+    align-self: flex-start;
+}
+
+/* ================= FOOTER ================= */
+footer 
+{
+    background: var(--secundario);
+    color: var(--blanco);
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) 
+{
+    header .container 
+    {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav 
+    {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .proyectos-grid 
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) 
+{
+    .proyectos-grid 
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 
+    {
+        font-size: 1.8rem;
+    }
+}
